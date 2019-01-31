@@ -16,7 +16,7 @@
     10.排序字段 选传。第一列字段信息，第二列描述信息，第五列 排序 desc 或者asc。这以创建时间倒序来显示
        第一列 "create_time" 第二列 "创建时间"，第五列"desc"
     11.点击保存。
-### 到此接口配置信息已经生成。查看json 内容。复制json内容以json 方式 向insight/service/result 发http post请求就能获取到该接口的数据。
+### 到此接口配置信息已经生成。查看json 内容。复制json内容,以ajax json方式 向insight/service/result 发http post请求就能获取到该接口的数据。
 
 点击测试，是发了一个请求。可以查看接口数据。
 
