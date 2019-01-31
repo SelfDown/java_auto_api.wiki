@@ -8,7 +8,7 @@
     5. 配置出来的接口都是在线更新，不需要重启
 ## 系统架构
     1. 使用java maven 构建项目。
-    2. 基于spring boot 的http 请求框架 。将配置的 sql 映射成 http 接口。前端以json 字符串方式提交
+    2. 后台基于spring boot 的http 请求框架 。将配置的 sql 映射成 http 接口。前端以json 字符串方式提交
     3. sqlite 存储接口配置信息
     4. mysql 数据库进行存储
     5. 前端vue展示页面，用户交互
