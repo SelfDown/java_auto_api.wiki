@@ -28,6 +28,9 @@
      8.init_data_service 新建的是初始化数据，暂时没有实现
      9.点击保存。配置信息就生成了。
 
-在database_table 第一条记录就是 service_table_blog。点击测试，会提示需要登录。然后修改记录将login_require 改为false,
-再点击测试，会提示成功。去数据库看看，就会发现一家创建表
+在database_table 第一条记录就是 service_table_blog。点击测试，会提示需要登录,这里没有介绍到创建用户以及登录，先暂时免登录。然后修改记录将login_require 改为false,
+再点击测试，会提示成功。去数据库看看，就会发现创建表blog 表。
+## 请记得吧login_require 改为true ,如果不需要登录就能访问接口会很不安全
+## 如果创建不成功，检查service_read_source，service_write_source的host,username,password,database 是否配置正确
+恭喜！到此创建表配置完成，
 
