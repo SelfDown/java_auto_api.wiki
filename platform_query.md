@@ -32,5 +32,5 @@
 
 也可以点击"查看json"  复制信息框里{   "service": "service_blog_query" } 复制到 insight/service/result 后的文本框内点击提交可以查看接口返回数据
 
-
+### http 接口已经生成，点击查看文档，可以查看接口调用方式
 
