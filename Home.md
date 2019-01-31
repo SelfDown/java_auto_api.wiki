@@ -11,6 +11,6 @@
     2. 基于spring boot 的http 请求框架 。将配置的 sql 映射成 http 接口。前端以json 字符串方式提交
     3. sqlite 存储接口配置信息
     4. mysql 数据库进行存储
-    5. 前台vue展示页面，用户交互
+    5. 前端vue展示页面，用户交互
     
 
