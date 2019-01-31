@@ -16,7 +16,18 @@
     4.是否需要登录，"true"。不用变，需要登录才能访问这个接口
     5.table_name 写 "blog"。这个就是以后数据库的表名
     6.字段名称，现在已经有id,name,create_time,create_by,update_time,update_by,delete_flag。不用动。
-       点击"新增item",会复制最后一列，修改最后一条记录第一列，
-      "delete_flag" 改为 "title" 
+       点击"新增item",会复制最后一列，修改最后一条记录，
+       第一列改为 "title" 
        第二列备注改为"标题"
-       第三列 "varchar,255",表示varchar类型，长度255 足够了
+       第三列 "varchar,255",表示varchar类型，长度255 足够了。
+       同样点击"新增item"添加content。
+       第一列改为"content"
+       第二列改为"内容"
+       第三列改为"varchar,8192"
+     7.engine innodb 不用变
+     8.init_data_service 新建的是初始化数据，暂时没有实现
+     9.点击保存。配置信息就生成了。
+
+在database_table 第一条记录就是 service_table_blog。点击测试，会提示需要登录。然后修改记录将login_require 改为false,
+再点击测试，会提示成功。去数据库看看，就会发现一家创建表
+
