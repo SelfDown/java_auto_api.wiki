@@ -11,3 +11,12 @@
 这里以blog为例，创建一张表，包含title(标题),content(内容)，以及默认创建人，创建时间等等
 
     1.点击"新增 database_table 服务",右侧将出现 database_table 的配置信息。
+    2.service 中填写 "service_table_blog"，这就是这个接口的标志符。访问创建blog表接口必须带上这个标志符，全局唯一。
+    3.备注中写一下自己的看的信息，博客表
+    4.是否需要登录，"true"。不用变，需要登录才能访问这个接口
+    5.table_name 写 "blog"。这个就是以后数据库的表名
+    6.字段名称，现在已经有id,name,create_time,create_by,update_time,update_by,delete_flag。不用动。
+      点击"新增item",会复制最后一列，修改最后一条记录第一列，
+      "delete_flag" 改为 "title" 
+       第二列备注改为"标题"
+       第三列 "varchar,255",表示varchar类型，长度255 足够了
