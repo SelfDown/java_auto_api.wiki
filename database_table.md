@@ -10,4 +10,4 @@
 ### 项目搭建,启动后访问 http://localhost:8080/insight-api.html 选择 database_table
 这里以blog为例，创建一张表，包含title(标题),content(内容)，以及默认创建人，创建时间等等
 
-    1.点击"新增 database_table 服务",右侧将出现 database的配置信息。
+    1.点击"新增 database_table 服务",右侧将出现 database_table 的配置信息。
